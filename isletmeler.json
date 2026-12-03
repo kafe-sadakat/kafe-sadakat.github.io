@@ -1,0 +1,4 @@
+{
+ "aciklama": "Mührüm merkezi dizinine alınan işletme sunucuları. Her kayıt: {\"url\": \"https://<isletme-sunucusu>\", \"featured\": false, \"aktif\": true}. Yalnız https. Dizin (dizin.json) tools/build_directory.py ile her gün ve bu dosya değişince .github/workflows/dizin.yml tarafından yeniden üretilir; konum ve sektör her işletmenin müdür panelinden gelir. Demo / test sunucularını buraya EKLEMEYİN (gerçek olmayan işletme kullanıcılara gösterilir).",
+ "isletmeler": []
+}
