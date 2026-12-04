@@ -1,4 +1,113 @@
 {
- "aciklama": "Mührüm merkezi dizinine alınan işletme sunucuları. Her kayıt: {\"url\": \"https://<isletme-sunucusu>\", \"featured\": false, \"aktif\": true}. Yalnız https. Dizin (dizin.json) tools/build_directory.py ile her gün ve bu dosya değişince .github/workflows/dizin.yml tarafından yeniden üretilir; konum ve sektör her işletmenin müdür panelinden gelir. Demo / test sunucularını buraya EKLEMEYİN (gerçek olmayan işletme kullanıcılara gösterilir).",
- "isletmeler": []
+ "aciklama": "Mührüm merkezi dizinine alınan işletme sunucuları. Her kayıt: {\"url\": \"https://<isletme-sunucusu>\", \"featured\": false, \"aktif\": true}. Yalnız https. dizin.json, tools/build_directory.py ile her gün ve bu dosya değişince .github/workflows/dizin.yml tarafından yeniden üretilir; konum ve sektör her işletmenin müdür panelinden gelir. ŞU AN YALNIZ ÖRNEK (DEMO) İŞLETMELER VAR: kapalı test dönemi için eklendi, adlarında 'Demo' yazar, gerçek değildir — herkese açık yayından ÖNCE kaldırılacak.",
+ "isletmeler": [
+  {
+   "url": "https://34-179-230-228.sslip.io",
+   "featured": true,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-kahve-evi.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-firin.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-tatlici.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-burger.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-cay-evi.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-pizza.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-dondurma.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-kahvalti.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-kofteci.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-berber.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-kuafor.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-guzellik.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-cicekci.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-oto-yikama.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-terzi.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  },
+  {
+   "url": "https://demo-pet-kuafor.34-179-230-228.sslip.io",
+   "featured": false,
+   "aktif": true,
+   "demo": true
+  }
+ ]
 }
