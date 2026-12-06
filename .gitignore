@@ -1,0 +1,12 @@
+# Python (tools/build_directory.py)
+__pycache__/
+*.pyc
+
+# yerel ortam / sırlar
+.env
+.env.*
+
+# işletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
