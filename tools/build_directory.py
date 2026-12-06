@@ -2,7 +2,8 @@
 """
 Mührüm merkezi işletme dizini üreticisi.
 
-`isletmeler.json` içindeki her işletme sunucusunun herkese açık `GET {url}/api/public-info` yanıtını okur ve mobil
+`isletmeler.json` içindeki her işletme sunucusunun herkese açık `GET {url}/api/public-info` (ad, konum, logo, kapak)
+ve anonim `GET {url}/api/home-data` (menü + aktif kampanyalar, görselleriyle) yanıtlarını okur ve mobil
 uygulamanın `DirectoryCafe` biçiminde `dizin.json` yazar (GitHub Pages: https://kafe-sadakat.github.io/dizin.json).
 Mobil uygulama bu dosyayı derleme ortamındaki `APP_DIRECTORY_URL` ile okur (cafe-loyalty-mobile/src/services/
 cafeDirectory.ts `fetchRemoteDirectory`). Sunucu tarafı: cafe-loyalty-template/docs/LOCATION.md.
@@ -12,7 +13,9 @@ Kullanım:  python tools/build_directory.py            (dizin.json'u günceller;
 
 Kurallar:
 - Yalnızca https adresleri. Sunucudan gelen her alan doğrulanır, uzunluğu kısılır (işletme sunucusu dizine istediği
-  metni / adresi sokamaz). Logo yalnızca işletmenin kendi alan adındaysa alınır.
+  metni / adresi sokamaz). Logo, kapak, ürün ve kampanya görselleri yalnızca işletmenin kendi alan adındaysa alınır;
+  kampanyaların dış bağlantısı (`action_url`) dizine taşınmaz. Ürün / kampanya sayısı sınırlıdır.
+- Menü alınamazsa (eski sunucu, geçici hata) önceki dizindeki menü ve kampanyalar korunur.
 - Bir sunucuya ulaşılamazsa önceki dizindeki kaydı korunur (`staleSince` ile); 14 günden uzun süredir ulaşılamayan
   kayıt düşer. Böylece kısa kesintide işletme dizinden kaybolmaz.
 - Yalnızca Python standart kitaplığı; dış bağımlılık yok.
@@ -35,6 +38,9 @@ OUTPUT = ROOT / "dizin.json"
 
 TIMEOUT = 12
 MAX_BYTES = 64 * 1024
+MAX_HOME_BYTES = 512 * 1024   # home-data menü + KVKK metni içerir
+MAX_PRODUCTS = 120
+MAX_CAMPAIGNS = 10
 STALE_DROP_DAYS = 14
 USER_AGENT = "MuhrumDirectoryBot/1.0 (+https://kafe-sadakat.github.io/)"
 
@@ -71,19 +77,32 @@ def cafe_id(server_url: str) -> str:
     return f"dir_{slug}"
 
 
-def fetch_public_info(server_url: str) -> dict:
-    req = urllib.request.Request(
-        server_url + "/api/public-info", headers={"Accept": "application/json", "User-Agent": USER_AGENT},
-    )
+def _get_json(url: str, max_bytes: int) -> dict:
+    req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as res:  # noqa: S310 (yalnız https, normalize_https)
         if res.status != 200:
             raise ValueError(f"HTTP {res.status}")
-        body = res.read(MAX_BYTES + 1)
-    if len(body) > MAX_BYTES:
+        body = res.read(max_bytes + 1)
+    if len(body) > max_bytes:
         raise ValueError("yanıt çok büyük")
     data = json.loads(body.decode("utf-8"))
-    if not isinstance(data, dict) or data.get("status") != "success":
+    if not isinstance(data, dict):
         raise ValueError("geçersiz yanıt")
+    return data
+
+
+def fetch_public_info(server_url: str) -> dict:
+    data = _get_json(server_url + "/api/public-info", MAX_BYTES)
+    if data.get("status") != "success":
+        raise ValueError("geçersiz yanıt")
+    return data
+
+
+def fetch_menu(server_url: str) -> dict:
+    """Anonim home-data (çerezsiz; müşteri oluşturmaz): yalnız products / campaigns / menu_note kullanılır."""
+    data = _get_json(server_url + "/api/home-data", MAX_HOME_BYTES)
+    if not isinstance(data.get("products"), list) or not isinstance(data.get("campaigns"), list):
+        raise ValueError("menü yok")
     return data
 
 
@@ -103,7 +122,80 @@ def _same_host_https(url: str, server_url: str) -> bool:
     return u.scheme == "https" and (u.hostname or "").lower() == (urllib.parse.urlsplit(server_url).hostname or "")
 
 
-def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
+def asset_url(value, server_url: str) -> str | None:
+    """Görsel adresi: göreli yol (`static/uploads/x.jpg`) → mutlak; mutlaksa yalnız işletmenin kendi alan adı."""
+    raw = clean_text(value, 300)
+    if not raw:
+        return None
+    if "://" in raw or raw.startswith("//"):
+        return raw if _same_host_https(raw, server_url) else None
+    rel = raw.lstrip("/")
+    if rel.startswith("k/"):
+        rel = rel[2:]
+    if not re.fullmatch(r"[A-Za-z0-9._/-]+", rel) or ".." in rel:
+        return None
+    return f"{server_url}/{rel}"
+
+
+def _num(value, lo: float, hi: float) -> float | None:
+    try:
+        num = float(value)
+    except (TypeError, ValueError):
+        return None
+    return round(num, 2) if lo <= num <= hi else None
+
+
+def _int(value, lo: int, hi: int, default: int) -> int:
+    try:
+        return max(lo, min(hi, int(value)))
+    except (TypeError, ValueError):
+        return default
+
+
+def to_products(raw: list, server_url: str) -> list:
+    out = []
+    for p in raw:
+        if not isinstance(p, dict) or not clean_text(p.get("name"), 80):
+            continue
+        out.append({
+            "id": _int(p.get("id"), 0, 10**9, len(out) + 1),
+            "name": clean_text(p.get("name"), 80),
+            "description": clean_text(p.get("description"), 300) or None,
+            "price": _num(p.get("price"), 0, 1_000_000),
+            "category": clean_text(p.get("category"), 40) or None,
+            "image_url": asset_url(p.get("image_url"), server_url),
+            "is_new": bool(p.get("is_new")),
+            "discount_price": _num(p.get("discount_price"), 0, 1_000_000),
+            "discount_label": clean_text(p.get("discount_label"), 40) or None,
+        })
+        if len(out) >= MAX_PRODUCTS:
+            break
+    return out
+
+
+def to_campaigns(raw: list, server_url: str) -> list:
+    out = []
+    for c in raw:
+        if not isinstance(c, dict) or not clean_text(c.get("title"), 120) or not c.get("active", True):
+            continue
+        out.append({
+            "id": _int(c.get("id"), 0, 10**9, len(out) + 1),
+            "title": clean_text(c.get("title"), 120),
+            "description": clean_text(c.get("description"), 600) or None,
+            "image_url": asset_url(c.get("image_url"), server_url),
+            "badge": clean_text(c.get("badge"), 20) or None,
+            "active": True,
+            "created_at": clean_text(c.get("created_at"), 40) or None,
+            "reward_stamps": _int(c.get("reward_stamps"), 0, 30, 0),
+            "action_url": None,
+            "action_label": None,
+        })
+        if len(out) >= MAX_CAMPAIGNS:
+            break
+    return out
+
+
+def to_directory_cafe(server_url: str, info: dict, entry: dict, menu: dict | None = None) -> dict:
     """public-info → mobil DirectoryCafe. Tüm alanlar doğrulanır."""
     name = clean_text(info.get("business_name"), 60) or "İşletme"
     sector = info.get("sector") if info.get("sector") in ("food_coffee", "local_shop") else ""
@@ -123,7 +215,9 @@ def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
     logo = clean_text(info.get("logo_url"), 300)
     if not (logo and _same_host_https(logo, server_url)):
         logo = ""
+    cover = asset_url(info.get("cover_url"), server_url) or ""
     supports_nfc = info.get("supports_nfc") is True
+    menu = menu or {}
     return {
         "id": cafe_id(server_url),
         "name": name,
@@ -143,15 +237,16 @@ def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
         "openHours": "",
         "accentColor": accent,
         "logoUrl": logo,
+        "coverUrl": cover,
         "stampTarget": stamp_target,
         "rewardName": clean_text(info.get("reward_name"), 80) or "Ödül",
         "supportsNfc": supports_nfc,
         "amenities": {"wifi": False, "work": False, "garden": False, "parking": False, "vegan": False, "meeting": False},
         "tags": ["QR", "NFC"] if supports_nfc else ["QR"],
         "serverUrl": server_url,
-        "products": [],
-        "campaigns": [],
-        "menuNote": None,
+        "products": to_products(menu.get("products") or [], server_url),
+        "campaigns": to_campaigns(menu.get("campaigns") or [], server_url),
+        "menuNote": clean_text(menu.get("menu_note"), 300) or None,
     }
 
 
@@ -162,7 +257,8 @@ def load_json(path: Path, default):
         return default
 
 
-def build(now: datetime, fetch=fetch_public_info, source_path: Path = SOURCE, output_path: Path = OUTPUT):
+def build(now: datetime, fetch=fetch_public_info, source_path: Path = SOURCE, output_path: Path = OUTPUT,
+          fetch_menu_fn=fetch_menu):
     source = load_json(source_path, {"isletmeler": []})
     prev_cafes = (load_json(output_path, {}) or {}).get("cafes", [])
     previous = {c.get("serverUrl"): c for c in prev_cafes if isinstance(c, dict)}
@@ -176,8 +272,20 @@ def build(now: datetime, fetch=fetch_public_info, source_path: Path = SOURCE, ou
             continue
         seen.add(server_url)
         try:
-            cafe = to_directory_cafe(server_url, fetch(server_url), entry)
-            log.append(f"ok  {server_url}  {cafe['name']} — {cafe['district']}, {cafe['city']}")
+            info = fetch(server_url)
+            old = previous.get(server_url) or {}
+            try:
+                menu = fetch_menu_fn(server_url)
+                menu_note = ""
+            except (urllib.error.URLError, OSError, ValueError, TimeoutError) as exc:
+                # Menü alınamadı: önceki dizindeki menü / kampanyalar korunur (zaten doğrulanmış veridir)
+                menu = None
+                menu_note = f" (menü alınamadı, önceki korundu: {exc})"
+            cafe = to_directory_cafe(server_url, info, entry, menu)
+            if menu is None:
+                cafe.update({k: old.get(k, cafe[k]) for k in ("products", "campaigns", "menuNote")})
+            log.append(f"ok  {server_url}  {cafe['name']} — {cafe['district']}, {cafe['city']} · "
+                       f"{len(cafe['products'])} ürün, {len(cafe['campaigns'])} kampanya{menu_note}")
         except (urllib.error.URLError, OSError, ValueError, TimeoutError) as exc:
             old = previous.get(server_url)
             stale_since = (old or {}).get("staleSince") or now.date().isoformat()

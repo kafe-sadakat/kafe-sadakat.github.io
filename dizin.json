@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:51:37+00:00",
+ "generated_at": "2026-12-06T14:20:44+00:00",
  "version": 1,
  "cafes": [
   {
@@ -21,6 +21,7 @@
    "openHours": "",
    "accentColor": "#0F766E",
    "logoUrl": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 İç-Dış Yıkama",
    "supportsNfc": false,
@@ -36,9 +37,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-oto-yikama.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Dış Yıkama",
+     "description": "Köpüklü",
+     "price": 200.0,
+     "category": "Yıkama",
+     "image_url": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/2ce6e929812d4b8d855856c424391daf.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "İç-Dış Yıkama",
+     "description": "Süpürge dahil",
+     "price": 350.0,
+     "category": "Yıkama",
+     "image_url": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/da994b38d5a7403586f8e98bb965a7a4.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Pasta Cila",
+     "description": "Tam araç",
+     "price": 1500.0,
+     "category": "Bakım",
+     "image_url": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/6a1d0ee9e43f4cb19f0a862578baa291.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Motor Yıkama",
+     "description": "Buharlı",
+     "price": 400.0,
+     "category": "Bakım",
+     "image_url": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/7e82f63152504f9aad3ac7acf48f6dfd.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🚗 Hafta içi 10–14 arası iç-dış 300 ₺",
+     "description": "Randevusuz.",
+     "image_url": "https://demo-oto-yikama.34-179-230-228.sslip.io/static/uploads/2bb139f665b74d9fa7f22a9dda6d8931.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:22:59.753983+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-guzellik.34-179-230-228.sslip.io",
@@ -59,6 +118,7 @@
    "openHours": "",
    "accentColor": "#E11D48",
    "logoUrl": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Kaş Bakımı",
    "supportsNfc": false,
@@ -74,9 +134,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-guzellik.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Kaş Alımı",
+     "description": "İp ile",
+     "price": 150.0,
+     "category": "Bakım",
+     "image_url": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/039611f6799346eba55731ae0631485d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Cilt Bakımı",
+     "description": "60 dk",
+     "price": 700.0,
+     "category": "Bakım",
+     "image_url": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/e6ab37cb845f4a8abaae5d2152d8d2aa.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Manikür",
+     "description": "Kalıcı oje hariç",
+     "price": 350.0,
+     "category": "El & Ayak",
+     "image_url": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/63aac74c0d9e40ee979cedde9818a45e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Pedikür",
+     "description": "Bakım dahil",
+     "price": 400.0,
+     "category": "El & Ayak",
+     "image_url": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/107c4ff8195d40808d09406ff1b19b10.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "💅 Manikür + pedikür 650 ₺",
+     "description": "Hafta içi geçerli.",
+     "image_url": "https://demo-guzellik.34-179-230-228.sslip.io/static/uploads/1c39a9ddeb3c46b2aeaa8dc16d5bc152.jpg",
+     "badge": "PAKET",
+     "active": true,
+     "created_at": "2026-12-04T22:22:34.039903+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-firin.34-179-230-228.sslip.io",
@@ -97,6 +215,7 @@
    "openHours": "",
    "accentColor": "#C2410C",
    "logoUrl": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Simit + Çay",
    "supportsNfc": false,
@@ -112,9 +231,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-firin.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Simit",
+     "description": "Taş fırından",
+     "price": 20.0,
+     "category": "Fırın",
+     "image_url": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/3d7f4ef2117c445eab302c4c6de135b9.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Poğaça",
+     "description": "Peynirli",
+     "price": 25.0,
+     "category": "Fırın",
+     "image_url": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/ae93401428dd4b55b69a4ca3114b4e80.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Açma",
+     "description": "Tereyağlı",
+     "price": 25.0,
+     "category": "Fırın",
+     "image_url": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/f0759ee7dc334c798f460a4953ee6891.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Çay",
+     "description": "İnce belli",
+     "price": 15.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/0ab8f74b1f4c46f2912443aef882ff52.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🥯 3 simit al, 1 çay bizden",
+     "description": "Her gün 07:00–10:00 arası.",
+     "image_url": "https://demo-firin.34-179-230-228.sslip.io/static/uploads/ec43211ff53549028c124e8e06ca184a.jpg",
+     "badge": "KAMPANYA",
+     "active": true,
+     "created_at": "2026-12-04T22:21:00.740158+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-pizza.34-179-230-228.sslip.io",
@@ -135,6 +312,7 @@
    "openHours": "",
    "accentColor": "#EA580C",
    "logoUrl": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Küçük Pizza",
    "supportsNfc": false,
@@ -150,9 +328,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-pizza.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Margherita",
+     "description": "Küçük boy",
+     "price": 220.0,
+     "category": "Pizzalar",
+     "image_url": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/3b3dff76873c4e30a4c2e66e8ca39ff2.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Karışık",
+     "description": "Orta boy",
+     "price": 320.0,
+     "category": "Pizzalar",
+     "image_url": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/93dd256ec863454890552065c07ba89f.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Sarımsaklı Ekmek",
+     "description": "4 dilim",
+     "price": 80.0,
+     "category": "Yanlar",
+     "image_url": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/a73b05b1fcee48d8829b948736adf97e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Limonata",
+     "description": "Ev yapımı",
+     "price": 60.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/eb54ac89ee0a4cd6b6dc173814333009.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🍕 Salı günü 2. pizza %50",
+     "description": "Aynı boy pizzalarda.",
+     "image_url": "https://demo-pizza.34-179-230-228.sslip.io/static/uploads/19255ed8313d49c08acfed4e9a2df26a.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:21:42.052307+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-burger.34-179-230-228.sslip.io",
@@ -173,6 +409,7 @@
    "openHours": "",
    "accentColor": "#B91C1C",
    "logoUrl": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Klasik Burger",
    "supportsNfc": false,
@@ -188,9 +425,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-burger.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Klasik Burger",
+     "description": "150 g dana köfte",
+     "price": 260.0,
+     "category": "Burgerler",
+     "image_url": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/bc1486b8233f43f286600a16e6e128bd.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Cheeseburger",
+     "description": "Çift cheddar",
+     "price": 290.0,
+     "category": "Burgerler",
+     "image_url": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/6d0a9a60555b4fa09d0e9c0cfe571a8a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Patates",
+     "description": "Baharatlı",
+     "price": 90.0,
+     "category": "Yanlar",
+     "image_url": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/f3f9041ca3d548478a0af0ef89d994c0.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Ayran",
+     "description": "Köpüklü",
+     "price": 35.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/0400318704044f9fb70f56192af8403d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🍔 Öğle menüsü 249 ₺",
+     "description": "Burger + patates + içecek, hafta içi 12–15.",
+     "image_url": "https://demo-burger.34-179-230-228.sslip.io/static/uploads/f67182670d5b4f70997cd0adc5f0ba83.jpg",
+     "badge": "MENÜ",
+     "active": true,
+     "created_at": "2026-12-04T22:21:24.760919+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-kuru-temizleme.34-179-230-228.sslip",
@@ -211,6 +506,7 @@
    "openHours": "",
    "accentColor": "#0369A1",
    "logoUrl": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Gömlek Ütü",
    "supportsNfc": false,
@@ -226,9 +522,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-kuru-temizleme.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Gömlek",
+     "description": "Yıkama + ütü",
+     "price": 90.0,
+     "category": "Temizleme",
+     "image_url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/dd02cfc52dbf48a6832c358704d79459.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Takım Elbise",
+     "description": "Kuru temizleme",
+     "price": 350.0,
+     "category": "Temizleme",
+     "image_url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/a1ebd5f90e33480c88d36108316807de.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Mont",
+     "description": "Kuru temizleme",
+     "price": 400.0,
+     "category": "Temizleme",
+     "image_url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/50e19f07ca4a4d34b8d53c4d08f205c4.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Perde",
+     "description": "Metre",
+     "price": 80.0,
+     "category": "Ev Tekstili",
+     "image_url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/c261da4d4b4a4483bc2fc24ac7d73ac0.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "👔 5 gömlek getir, 1'i bizden",
+     "description": "Her gün geçerli.",
+     "image_url": "https://demo-kuru-temizleme.34-179-230-228.sslip.io/static/uploads/d377c471829947d9940122e8c4100590.jpg",
+     "badge": "KAMPANYA",
+     "active": true,
+     "created_at": "2026-12-04T22:22:51.265489+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-terzi.34-179-230-228.sslip.io",
@@ -249,6 +603,7 @@
    "openHours": "",
    "accentColor": "#78350F",
    "logoUrl": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Paça Kısaltma",
    "supportsNfc": false,
@@ -264,9 +619,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-terzi.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Paça Kısaltma",
+     "description": "Pantolon",
+     "price": 150.0,
+     "category": "Tadilat",
+     "image_url": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/209d5399647e4f6690e578c550fa9733.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Fermuar Değişimi",
+     "description": "Pantolon / etek",
+     "price": 200.0,
+     "category": "Tadilat",
+     "image_url": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/e4850f7a818a4b9db345639eeeac70f6.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Daraltma",
+     "description": "Gömlek / ceket",
+     "price": 300.0,
+     "category": "Tadilat",
+     "image_url": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/54854cbea2b24bd199d3f0aa6f9e2e1b.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Söküm Dikiş",
+     "description": "Küçük onarım",
+     "price": 100.0,
+     "category": "Tadilat",
+     "image_url": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/f44d85dab5984230b3c02d0dff0a38a1.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🧵 Aynı gün teslim",
+     "description": "Saat 12'ye kadar bırakılan paçalar.",
+     "image_url": "https://demo-terzi.34-179-230-228.sslip.io/static/uploads/4c2541c139444199aec5f95e8aa6d0c3.jpg",
+     "badge": "HIZLI",
+     "active": true,
+     "created_at": "2026-12-04T22:23:07.784436+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-dondurma.34-179-230-228.sslip.io",
@@ -287,6 +700,7 @@
    "openHours": "",
    "accentColor": "#0EA5E9",
    "logoUrl": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "2 Top Dondurma",
    "supportsNfc": false,
@@ -302,9 +716,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-dondurma.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 4,
+     "name": "Waffle",
+     "description": "Meyveli",
+     "price": 170.0,
+     "category": "Tatlılar",
+     "image_url": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/48aa68b653e14a8bad7fa2428c53eeb2.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 1,
+     "name": "Tek Top",
+     "description": "Külah",
+     "price": 45.0,
+     "category": "Dondurma",
+     "image_url": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/2225d39cd97e41869b4a008afe1656c6.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Üç Top",
+     "description": "Kase",
+     "price": 120.0,
+     "category": "Dondurma",
+     "image_url": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/81563740ca964b3fb54e59f623530568.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Milkshake",
+     "description": "Çilekli",
+     "price": 110.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/cf5649bacf9f483e8803462803ddcf12.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🍦 Yeni lezzet: Fıstıklı",
+     "description": "Bu hafta tadım ücretsiz.",
+     "image_url": "https://demo-dondurma.34-179-230-228.sslip.io/static/uploads/75f7215fb7234dddacd318b0c7c9d767.jpg",
+     "badge": "YENİ",
+     "active": true,
+     "created_at": "2026-12-04T22:21:50.546883+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-kofteci.34-179-230-228.sslip.io",
@@ -325,6 +797,7 @@
    "openHours": "",
    "accentColor": "#7C2D12",
    "logoUrl": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Porsiyon Köfte",
    "supportsNfc": false,
@@ -340,9 +813,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-kofteci.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Izgara Köfte",
+     "description": "Piyaz ile",
+     "price": 240.0,
+     "category": "Izgara",
+     "image_url": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/2901829fba1b47fd892beb04ae70bcb4.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Etli Ekmek",
+     "description": "Konya usulü",
+     "price": 210.0,
+     "category": "Fırın",
+     "image_url": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/45be12d491834ff88d83e7d34245f368.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Piyaz",
+     "description": "Porsiyon",
+     "price": 70.0,
+     "category": "Yanlar",
+     "image_url": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/7d5dc335359141b89d74a1212f6a4d53.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Ayran",
+     "description": "Yayık",
+     "price": 35.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/c4e267970e2f49e4a1a5402cb4d1f2ef.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🔥 Öğrenciye köfte 199 ₺",
+     "description": "Öğrenci belgesiyle.",
+     "image_url": "https://demo-kofteci.34-179-230-228.sslip.io/static/uploads/9f240af7ad5e470c97e7104239263b8c.jpg",
+     "badge": "ÖĞRENCİ",
+     "active": true,
+     "created_at": "2026-12-04T22:22:08.556359+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-cay-evi.34-179-230-228.sslip.io",
@@ -363,6 +894,7 @@
    "openHours": "",
    "accentColor": "#15803D",
    "logoUrl": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "2 Çay",
    "supportsNfc": false,
@@ -378,9 +910,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-cay-evi.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Rize Çayı",
+     "description": "Demlik",
+     "price": 20.0,
+     "category": "Çaylar",
+     "image_url": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/bf5cd7a2455b43288b5dac848be39aca.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Fincan Çay",
+     "description": "Büyük",
+     "price": 30.0,
+     "category": "Çaylar",
+     "image_url": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/392171663c9f48a7bfdc9982864c4ab5.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Kuymak",
+     "description": "Tereyağlı",
+     "price": 180.0,
+     "category": "Yöresel",
+     "image_url": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/f20851c8f67a4baa9b5fe69379da2e74.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Laz Böreği",
+     "description": "Dilim",
+     "price": 90.0,
+     "category": "Yöresel",
+     "image_url": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/3b8314d1fda2429a9bab2bced38908d6.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🫖 Arkadaşını getir, ikinci çay bedava",
+     "description": "Her gün geçerli.",
+     "image_url": "https://demo-cay-evi.34-179-230-228.sslip.io/static/uploads/8bd7cd8609824511b931fb5cf36e898d.jpg",
+     "badge": "KAMPANYA",
+     "active": true,
+     "created_at": "2026-12-04T22:21:32.763779+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-cicekci.34-179-230-228.sslip.io",
@@ -401,6 +991,7 @@
    "openHours": "",
    "accentColor": "#16A34A",
    "logoUrl": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Tek Gül",
    "supportsNfc": false,
@@ -416,9 +1007,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-cicekci.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Tek Gül",
+     "description": "Kırmızı",
+     "price": 60.0,
+     "category": "Çiçekler",
+     "image_url": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/1397501c20da454bbae6d7be6c25304a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Buket",
+     "description": "Mevsim çiçekleri",
+     "price": 450.0,
+     "category": "Buketler",
+     "image_url": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/9095ad3f1d634e089f81ccb100f300bf.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Saksı Sukulent",
+     "description": "Küçük",
+     "price": 120.0,
+     "category": "Saksı",
+     "image_url": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/0d468434313648fa8519e7669b01e5ee.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Orkide",
+     "description": "Çift dal",
+     "price": 750.0,
+     "category": "Saksı",
+     "image_url": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/b02cc8e412184276a62ffbae0a40baa0.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🌷 Cuma günü buketlerde %10",
+     "description": "Mağazadan alımlarda.",
+     "image_url": "https://demo-cicekci.34-179-230-228.sslip.io/static/uploads/57bab1e1b4404109ae015ed63337981c.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:22:43.270588+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-kahve-evi.34-179-230-228.sslip.io",
@@ -439,6 +1088,7 @@
    "openHours": "",
    "accentColor": "#6F4E37",
    "logoUrl": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Filtre Kahve",
    "supportsNfc": false,
@@ -454,9 +1104,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-kahve-evi.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Filtre Kahve",
+     "description": "Günün çekirdeği",
+     "price": 95.0,
+     "category": "Sıcak Kahveler",
+     "image_url": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/7db2785c829341ffbe532b6cdcad57aa.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Latte",
+     "description": "Çift shot espresso, süt",
+     "price": 120.0,
+     "category": "Sıcak Kahveler",
+     "image_url": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/4008e1c56e964c8487deec2104d6dd58.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Soğuk Brew",
+     "description": "12 saat demlenmiş",
+     "price": 130.0,
+     "category": "Soğuk Kahveler",
+     "image_url": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/467fae4307c441edbb65dd84a7e40ad0.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Cheesecake",
+     "description": "Limonlu",
+     "price": 140.0,
+     "category": "Tatlılar",
+     "image_url": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/69ef911c85bd4474b64da1087b991cf2.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "☕ Sabah 10'a kadar filtre kahve 75 ₺",
+     "description": "Hafta içi her sabah geçerli.",
+     "image_url": "https://demo-kahve-evi.34-179-230-228.sslip.io/static/uploads/4842846a0c9545d091087b5ad8fd51f3.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:20:50.296443+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_34-179-230-228.sslip.io",
@@ -477,6 +1185,7 @@
    "openHours": "",
    "accentColor": "#5B2EFF",
    "logoUrl": "https://34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 5,
    "rewardName": "1 Kahve İkram",
    "supportsNfc": false,
@@ -492,9 +1201,960 @@
     "QR"
    ],
    "serverUrl": "https://34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 85,
+     "name": "Espresso",
+     "description": "Tek shot",
+     "price": 80.0,
+     "category": "Sıcak Kahveler",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/2665597463714f45a4ae4e5471441ce5.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 86,
+     "name": "Cappuccino",
+     "description": "Süt köpüklü",
+     "price": 110.0,
+     "category": "Sıcak Kahveler",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/a7070e297d8c4cc9b613f6a3014c2a13.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 87,
+     "name": "Ice Latte",
+     "description": "Buzlu",
+     "price": 125.0,
+     "category": "Soğuk Kahveler",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/ada7814d0d5b4b5fb524393355b53992.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 65,
+     "name": "Türk Kahvesi",
+     "description": null,
+     "price": 140.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/03db5456c50a47efbc0e793e2487d567.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 66,
+     "name": "Double Türk Kahvesi",
+     "description": null,
+     "price": 195.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5fb18c478e924e45879b3695a535844f.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 67,
+     "name": "Çay",
+     "description": null,
+     "price": 60.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/9866164585084139aeb0411b09f9261d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 68,
+     "name": "Fincan Çay",
+     "description": null,
+     "price": 70.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/cff12949f7c04ae7af3726b1019e0982.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 69,
+     "name": "Limonata",
+     "description": null,
+     "price": 165.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/35f4557b47484b149d8e35a498fae7b7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 70,
+     "name": "Churchill",
+     "description": null,
+     "price": 125.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/852005617161454b86c453b7312e5619.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 71,
+     "name": "Soda",
+     "description": null,
+     "price": 60.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/03097838f70d4e1d9c7b244023bc72e9.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 72,
+     "name": "Soda Meyveli",
+     "description": null,
+     "price": 70.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/9d473770560c4c37a2e9cc98346d6d68.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 73,
+     "name": "Premium İçecek",
+     "description": null,
+     "price": 140.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/7bb73cde73f147f387950ece4704c4c7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 74,
+     "name": "Kutu İçecek",
+     "description": null,
+     "price": 110.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/96eea320d40f434082f7649762b3b8e2.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 75,
+     "name": "Su",
+     "description": null,
+     "price": 60.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/6101be7b761b4baf8c700cfd66ebc010.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 76,
+     "name": "Bir Top Dondurma",
+     "description": null,
+     "price": 50.0,
+     "category": "Alaturka",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/a5fdff75fb0c44b184b1301cd5e8fe05.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 30,
+     "name": "Affogato",
+     "description": "Vanilyalı dondurma üzerine sıcak espresso.",
+     "price": 240.0,
+     "category": "Dessert Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5dcd1d75e69146c4b062faec1dd9e599.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 31,
+     "name": "Caramel Hazelnut Affogato",
+     "description": "Karamel sos ve kavrulmuş fındık eşliğinde sunulur.",
+     "price": 260.0,
+     "category": "Dessert Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1520ddd5adad496386ccc0ac420b660e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 32,
+     "name": "Biscoff Affogato",
+     "description": "Biscoff aroması ve espresso uyumu.",
+     "price": 260.0,
+     "category": "Dessert Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/26916df0bf2241b5800dce6158e3a7bc.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 33,
+     "name": "Affogato al Pistachio",
+     "description": "Antep fıstıklı dondurma ve sıcak espresso.",
+     "price": 260.0,
+     "category": "Dessert Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/7a5b83d7cde94710bc4d75723476cec0.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 1,
+     "name": "Espresso",
+     "description": "Yoğun aromalı klasik İtalyan espresso.",
+     "price": 130.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/f96a4db1b33c4d12a1d6ac83a6165af3.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Americano",
+     "description": "Çift shot espresso.",
+     "price": 170.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/2e762431af4047e1830434c754bec426.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Espresso Lungo",
+     "description": "Uzun çekimli, güçlü ve yoğun tat.",
+     "price": 170.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/bef40c2017534653ad46b7ff906120f8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Filter Coffee",
+     "description": "Demleme premium lezzet.",
+     "price": 170.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/9c47e81190fd4abab0f453e254ec7647.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 5,
+     "name": "Filter Coffee with Milk",
+     "description": "Espresso ve sıcak süt ile hazırlanır.",
+     "price": 195.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/fc6fe1dc83384e80b6bc52c46fb5e475.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 6,
+     "name": "Con Panna",
+     "description": "Espresso üzerine krema.",
+     "price": 145.0,
+     "category": "Espresso Bar",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/e2794db5e410477485467888a6a0e635.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 77,
+     "name": "Ek Espresso Shot",
+     "description": null,
+     "price": 30.0,
+     "category": "Extra",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/98000e5f85654facb3917bc982e67cd8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 78,
+     "name": "Bitkisel Süt Değişimi",
+     "description": null,
+     "price": 35.0,
+     "category": "Extra",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/f345ed043478408fba7e583589a007ee.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 79,
+     "name": "Extra Aromalar",
+     "description": null,
+     "price": 35.0,
+     "category": "Extra",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/642b8ae91198437ba0367758d5ee62ec.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 54,
+     "name": "Classic Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/80a92ed2d1b4496abe7173a9385c330a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 55,
+     "name": "Vanilla Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/bbfdf5f161c54d7fbe0b07ce23b0ff6e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 56,
+     "name": "Strawberry Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/fcd43d7621f845daada9e9fe6a6193fd.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 57,
+     "name": "Popcorn Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/74ce9823c62f448781ef987c7b472e06.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 58,
+     "name": "Pumpkin Spice Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/4ed5e761cc7a43d582bcf4f59c45a395.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 59,
+     "name": "Matcha Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/03b5beae2fb94f0ebbb26e8c4b1da1b3.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 60,
+     "name": "Biscoff Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/0b3ed083d6e04223b0f24f1ec90288f1.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 61,
+     "name": "Salted Caramel Frappe",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frappe",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1cefdb4c2211446da6fb0e935de11d53.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 49,
+     "name": "Mango Frozen",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frozen",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1991def6274a481ea0a414cd31acff67.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 50,
+     "name": "Peach Frozen",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frozen",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/4264857632b7450ba53ff1c3aa996c83.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 51,
+     "name": "Strawberry Frozen",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frozen",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/fb09c27b9f434f988525ca1cd4511ee5.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 52,
+     "name": "Blackberry Frozen",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frozen",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/bbe3da7e31ab46a3a8ccd30ace83dd7b.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 53,
+     "name": "Green Apple Frozen",
+     "description": "Büyük boy: 255 ₺.",
+     "price": 240.0,
+     "category": "Frozen",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/7182943c8a3e426490b1161d616f9204.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 19,
+     "name": "Iced Americano",
+     "description": "Saf espresso ve buz gibi suyun ferahlatıcı buluşması. Büyük boy: 200 ₺.",
+     "price": 185.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/070853b1ea69463ca2489989987c2c96.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 20,
+     "name": "Iced Latte",
+     "description": "Yoğun espressonun soğuk süt ve buzla pürüzsüz uyumu. Büyük boy: 220 ₺.",
+     "price": 205.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/d0609e3d34cc4e13b8b7a64cf302d883.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 21,
+     "name": "Iced Dirty Matcha Latte",
+     "description": "Asya'nın dinginliği, İtalya'nın enerjisiyle buluştu. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/004184f343be4b28ab2c3c931a01c8d5.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 22,
+     "name": "Iced Dirty Ube Latte",
+     "description": "Vanilya ve kurabiye notalarıyla Filipinler'den gelen büyüleyici lezzet. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1b9cd99bae5d446daacb71f9ff746284.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 23,
+     "name": "Ice Pumpkin Spice Latte",
+     "description": "Balkabağı baharatların ferahlatıcı yorumu. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5ed4c1f5eca94afaaec26afb5152eb69.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 24,
+     "name": "Iced Tiramisu Latte",
+     "description": "İtalyan tatlısının en kahve sever hali. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5d10708bf8d74fc2bd6771562efa3d0a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 25,
+     "name": "Iced Salted Caramel Latte",
+     "description": "Tuzlu karamel ile benzersiz tat. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5902ebf1cc7f4e8c9058c6ecfec3f36d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 26,
+     "name": "Iced Pistachio Cream Latte",
+     "description": "Antep fıstığının yeşil ve tatlı notalarıyla taçlanıyor. Büyük boy: 275 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/51e7d9b84f5a459b88be4cef0e06b79d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 27,
+     "name": "Ice Mocha",
+     "description": "Tatlı bir serinlik arayanlara. Büyük boy: 260 ₺.",
+     "price": 245.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/0ad2d44eb4b04df684ae1587282d3169.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 28,
+     "name": "Ice Filter Coffee",
+     "description": "Soğuk demleme, yumuşak içim. Büyük boy: 200 ₺.",
+     "price": 185.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/28d0e42beb954d8896a2ea8df6d37f6e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 29,
+     "name": "Iced Biscoff Latte",
+     "description": "Gerçek Lotus Biscoff ezmesinin zengin dokusuyla. Büyük boy: 265 ₺.",
+     "price": 250.0,
+     "category": "Iced Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/d095cb11658a43028c95192f19cfc3fa.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 7,
+     "name": "Cappuccino",
+     "description": "Kahvenin köpüğü ile klasik İtalyan lezzeti.",
+     "price": 195.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/d804492e12c9450f8eaf2f2230547ca8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 8,
+     "name": "Caffè Latte",
+     "description": "Bol sütlü, yumuşak içimli kahve.",
+     "price": 195.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1239ecaff9c74fefb79ad748a4e603d9.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 9,
+     "name": "Mocha",
+     "description": "Gerçek çikolatanın yoğun aroması.",
+     "price": 215.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/1d10193f2f2f4d9daf04a2492ff5d301.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 10,
+     "name": "Flat White",
+     "description": "Yoğun espresso ve ince dokulu süt.",
+     "price": 195.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/bb6ff2feeeac40e5849f681b53cb693c.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 11,
+     "name": "Angel White Mocha",
+     "description": "Beyaz çikolata ve espresso uyumu.",
+     "price": 205.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/fa7fcfe694b1478ca7032e4fa3d02202.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 12,
+     "name": "Caramel Macchiato",
+     "description": "Karamel soslu espresso.",
+     "price": 215.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/cf1ba9c5358742119f5c33ce928ee7b7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 13,
+     "name": "Tiramisu Latte",
+     "description": "İtalyan tatlısı espresso ile buluştu.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/d5348dfd24ad4034862a90fd8e39f6cf.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 14,
+     "name": "Pumpkin Spice Latte",
+     "description": "Balkabağı baharatlarının doygun yorumu.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/73fa22f66d784a7d8b21a3f5e9b28366.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 15,
+     "name": "Salted Caramel Latte",
+     "description": "Karamelin en iddialı hali.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/61f51ae7bd9d4a8b8e4f78a7b657e1e3.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 16,
+     "name": "Popcorn Latte",
+     "description": "Patlamış mısır aromasıyla hazırlanan nostaljik lezzet.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5eff0766c49445d78b9018cd88bb61e8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 17,
+     "name": "Matcha Latte",
+     "description": "Asya'nın binlerce yıllık çay seremonisi bardağınızda.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/7a030c97711c4a8b92e7b5e12d8e8f03.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 18,
+     "name": "Ube Latte",
+     "description": "Filipinler'den gelen büyüleyici mor lezzet.",
+     "price": 245.0,
+     "category": "Milk Coffee",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/752850069cd048bfb7b3f8f2e9b13135.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 62,
+     "name": "Vanilya Milkshake",
+     "description": "Büyük boy: 245 ₺.",
+     "price": 230.0,
+     "category": "Milkshakes",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/92bd701e5a414c6597a177a32eb71d80.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 63,
+     "name": "Chocolate Milkshake",
+     "description": "Büyük boy: 245 ₺.",
+     "price": 230.0,
+     "category": "Milkshakes",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/18cef2ec8b0a48c991d3e7c80c00a658.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 64,
+     "name": "Strawberry Milkshake",
+     "description": "Büyük boy: 245 ₺.",
+     "price": 230.0,
+     "category": "Milkshakes",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/68caa24b4ed444aead1da92b806e62bd.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 40,
+     "name": "Cool Lime",
+     "description": "Lime, taze nane ve soda ile hazırlanan canlı ve serinletici kokteyl. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/dec13997bd0940fe89042e67d39fef43.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 41,
+     "name": "Berry Hibiscus",
+     "description": "Orman meyveleri, hibiskus ve ferahlatıcı dokunuşların dengeli buluşması. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/cc8f3b8c3dec461182e0a62d3dc3b70e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 42,
+     "name": "Mürver",
+     "description": "Mürver çiçeği, limon ve soda ile hazırlanan zarif, aromatik ve ferah bir kokteyl. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/bffd6ccef75146398a93f5fd65affef2.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 43,
+     "name": "Orange Mango",
+     "description": "Taze portakal ve mango aromalarının tropikal, tatlı ve ferah uyumu. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/e0c7e2508c3746799ab1316bd711d66c.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 44,
+     "name": "Nektarin Reyhan",
+     "description": "Nektarinin tatlılığı, reyhan ve ferahlatıcı dokunuşuyla. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/5b0d73355c97497ca39a4eb567a945ec.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 45,
+     "name": "Velvet Berry",
+     "description": "Yoğun orman meyveleri ve biberiyenin sofistike dokunuşu. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/b33df475d37e4d4089cc5bdf31ae2bc8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 46,
+     "name": "Strawberry Basil",
+     "description": "Taze çilek, reyhan ve limonun aromatik ve ferahlatıcı buluşması. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/25a28366e8bf4f0bb76b950e9765124b.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 47,
+     "name": "Peach Blossom",
+     "description": "Şeftali, zencefil ve limonun hafif baharatlı, ferah ve dengeli karışımı. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/e99d02d423de48e7b21650622efd9ec7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 48,
+     "name": "Skylime",
+     "description": "Turunçgil, lime, taze nane ve ferahlatıcı soda ile hazırlanan özgün kokteyl. Büyük boy: 250 ₺.",
+     "price": 235.0,
+     "category": "Mocktails",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/cce36ac571d64dc68275427b495d7e53.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 34,
+     "name": "House Signature Latte",
+     "description": "Vanilya, karamel ve çift espresso ile özel tarif. Büyük boy: 265 ₺.",
+     "price": 245.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/390d4d286bde4e6c99407176ee5f65a8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 35,
+     "name": "Kuzu Kulağı",
+     "description": "Kuzu kulağının kendine has hafif mayhoş notalarıyla sizlerle. Büyük boy: 255 ₺.",
+     "price": 235.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/e685a15082ad45a6ba9db9a1a9cb208b.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 36,
+     "name": "Green Detox",
+     "description": "Doğadan bardağa taptaze bir enerji. Şekersiz ve hafif. Büyük boy: 260 ₺.",
+     "price": 235.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/3e2563cb2c864ef4a49b7ab1a3148863.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 37,
+     "name": "Aşkolate",
+     "description": "Kalbinizi çalacak tatlı bir espresso molası. Büyük boy: 245 ₺.",
+     "price": 235.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/d6242b3fe0554e77b16706f6e1b9a501.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 38,
+     "name": "Shakerato",
+     "description": "İtalyan usulü buzlu espresso. Büyük boy: 245 ₺.",
+     "price": 235.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/e5794d156fc6491cb233ebabbacc155b.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 39,
+     "name": "Lemon Shakerato",
+     "description": "Limon ve şeker ile ferahlatıcı dokunuş. Büyük boy: 245 ₺.",
+     "price": 235.0,
+     "category": "Signature",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/cd0c9d49c6ca4f2a842ab23ad239fac5.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 88,
+     "name": "Kurabiye",
+     "description": "Çikolata parçacıklı",
+     "price": 60.0,
+     "category": "Atıştırmalık",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/0434005cd26a4796889db38873cfcf1e.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "☕ Öğrenciye kahve 89 ₺",
+     "description": "Öğrenci belgesiyle her gün.",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/b553cf44bd1d4867ab7b67967b55ca5e.jpg",
+     "badge": "ÖĞRENCİ",
+     "active": true,
+     "created_at": "2026-12-04T22:20:08.287313+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    },
+    {
+     "id": 2,
+     "title": "Kendi Termosunu Getir",
+     "description": "Kendi kupa veya termosunuzla yapacağınız tüm filtre kahve ve espresso bazlı içeceklerde anında sadakat mührü!",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/143535ae0e6e4426ba60f0036e2f81c0.jpg",
+     "badge": "Doğa Dostu",
+     "active": true,
+     "created_at": "2026-12-03T01:48:05.552307+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    },
+    {
+     "id": 1,
+     "title": "Pistachio Latte & Kruvasan",
+     "description": "Organik Antep fıstığı kreması ve yulaf sütüyle hazırlanan imza latte'mizde bu haftaya özel çift mühür fırsatı.",
+     "image_url": "https://34-179-230-228.sslip.io/static/uploads/71e51e38886442688530f42be8392b2d.jpg",
+     "badge": "Sezonluk",
+     "active": true,
+     "created_at": "2026-12-03T01:48:05.552307+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-pet-kuafor.34-179-230-228.sslip.io",
@@ -515,6 +2175,7 @@
    "openHours": "",
    "accentColor": "#F59E0B",
    "logoUrl": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Banyo",
    "supportsNfc": false,
@@ -530,9 +2191,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-pet-kuafor.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Banyo",
+     "description": "Küçük ırk",
+     "price": 400.0,
+     "category": "Bakım",
+     "image_url": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/483078cb5a864186a3e2639428451d89.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Tıraş",
+     "description": "Küçük ırk",
+     "price": 600.0,
+     "category": "Bakım",
+     "image_url": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/0003c100bcb24bcab7aa45e6767745ac.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Tırnak Kesimi",
+     "description": "Tüm ırklar",
+     "price": 150.0,
+     "category": "Bakım",
+     "image_url": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/41ad57b8f2b844a5b8426a40eaaca6b8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Kulak Temizliği",
+     "description": "Tüm ırklar",
+     "price": 150.0,
+     "category": "Bakım",
+     "image_url": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/bab8ed0817f04ebd834c3d521571ff7d.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🐶 İlk banyoda tırnak kesimi hediye",
+     "description": "Yeni müşterilere.",
+     "image_url": "https://demo-pet-kuafor.34-179-230-228.sslip.io/static/uploads/6c76e4d26ca5466e83fe44b02f4380f6.jpg",
+     "badge": "HEDİYE",
+     "active": true,
+     "created_at": "2026-12-04T22:23:15.791858+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-berber.34-179-230-228.sslip.io",
@@ -553,6 +2272,7 @@
    "openHours": "",
    "accentColor": "#1E3A8A",
    "logoUrl": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Ücretsiz Sakal Tıraşı",
    "supportsNfc": false,
@@ -568,9 +2288,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-berber.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Saç Kesimi",
+     "description": "Yıkama dahil",
+     "price": 300.0,
+     "category": "Hizmetler",
+     "image_url": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/0aa166b9769541fa88227b60d95bb7d7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Sakal Tıraşı",
+     "description": "Sıcak havlu",
+     "price": 150.0,
+     "category": "Hizmetler",
+     "image_url": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/8151f24f0a5d4e328a8ffdbae685f9ef.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Çocuk Kesimi",
+     "description": "12 yaş altı",
+     "price": 200.0,
+     "category": "Hizmetler",
+     "image_url": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/e603fc15dc8f43758bf22af7f696a5c8.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Saç + Sakal",
+     "description": "Paket",
+     "price": 400.0,
+     "category": "Paketler",
+     "image_url": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/e688cb8fd6df46ce9a5db345f5f1f3b7.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "💈 Salı ve çarşamba saç + sakal 350 ₺",
+     "description": "Randevulu gelişlerde.",
+     "image_url": "https://demo-berber.34-179-230-228.sslip.io/static/uploads/4601e9264b8e4214a2a6a60ceea44df4.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:22:16.768553+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-kahvalti.34-179-230-228.sslip.io",
@@ -591,6 +2369,7 @@
    "openHours": "",
    "accentColor": "#CA8A04",
    "logoUrl": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Menemen",
    "supportsNfc": false,
@@ -606,9 +2385,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-kahvalti.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Serpme Kahvaltı",
+     "description": "2 kişilik",
+     "price": 650.0,
+     "category": "Kahvaltı",
+     "image_url": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/f984dbdf92ea4c018ffd0b9a699bbf81.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Menemen",
+     "description": "Tereyağlı",
+     "price": 160.0,
+     "category": "Kahvaltı",
+     "image_url": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/4145e8defd644795adfc42448a4a40c4.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Gözleme",
+     "description": "Peynirli",
+     "price": 140.0,
+     "category": "Kahvaltı",
+     "image_url": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/ec344f94f31741bead1d3064bbcec3bc.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Çay",
+     "description": "Sınırsız",
+     "price": 50.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/f8a27e59d75a4a6ca5b796eea6b0674f.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🍳 Hafta içi serpme kahvaltı %15 indirimli",
+     "description": "Pazartesi–Cuma.",
+     "image_url": "https://demo-kahvalti.34-179-230-228.sslip.io/static/uploads/ac54db98657f4adab8bbb17c5e7435cb.jpg",
+     "badge": "FIRSAT",
+     "active": true,
+     "created_at": "2026-12-04T22:21:59.041568+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-kuafor.34-179-230-228.sslip.io",
@@ -629,6 +2466,7 @@
    "openHours": "",
    "accentColor": "#9333EA",
    "logoUrl": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Fön",
    "supportsNfc": false,
@@ -644,9 +2482,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-kuafor.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 1,
+     "name": "Fön",
+     "description": "Kısa / orta saç",
+     "price": 250.0,
+     "category": "Hizmetler",
+     "image_url": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/c1269cb1794747288c291855a1dc1f7a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 2,
+     "name": "Kesim + Fön",
+     "description": "Yıkama dahil",
+     "price": 450.0,
+     "category": "Hizmetler",
+     "image_url": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/19eab51d22914ed79fef4cca9c882067.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Boya",
+     "description": "Tek renk",
+     "price": 900.0,
+     "category": "Renk",
+     "image_url": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/209378537c414a80aba32107b77cbc6a.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Keratin Bakım",
+     "description": "Saç bakımı",
+     "price": 1200.0,
+     "category": "Bakım",
+     "image_url": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/a1e62a6d0439477690123575b91f1627.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "✨ İlk gelişe bakım maskesi hediye",
+     "description": "Kesim yaptıranlara.",
+     "image_url": "https://demo-kuafor.34-179-230-228.sslip.io/static/uploads/514e39e6beb74639b084ff38510aeda4.jpg",
+     "badge": "HEDİYE",
+     "active": true,
+     "created_at": "2026-12-04T22:22:25.762627+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   },
   {
    "id": "dir_demo-tatlici.34-179-230-228.sslip.io",
@@ -667,6 +2563,7 @@
    "openHours": "",
    "accentColor": "#DB2777",
    "logoUrl": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/logo-512.png",
+   "coverUrl": "",
    "stampTarget": 3,
    "rewardName": "1 Dilim Pasta",
    "supportsNfc": false,
@@ -682,9 +2579,67 @@
     "QR"
    ],
    "serverUrl": "https://demo-tatlici.34-179-230-228.sslip.io",
-   "products": [],
-   "campaigns": [],
-   "menuNote": null
+   "products": [
+    {
+     "id": 2,
+     "name": "Profiterol",
+     "description": "Bol soslu",
+     "price": 120.0,
+     "category": "Tatlılar",
+     "image_url": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/b66d0fa0bfe54e419791a43bfd4ef622.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 1,
+     "name": "Çikolatalı Pasta",
+     "description": "Dilim",
+     "price": 110.0,
+     "category": "Pastalar",
+     "image_url": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/464ee6bfe17b41d2b4a1f54d883d98c3.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 3,
+     "name": "Sütlaç",
+     "description": "Fırın sütlaç",
+     "price": 90.0,
+     "category": "Sütlü Tatlılar",
+     "image_url": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/2cf3084afb6a43e4a151a11900818bb4.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    },
+    {
+     "id": 4,
+     "name": "Türk Kahvesi",
+     "description": "Lokum ile",
+     "price": 70.0,
+     "category": "İçecekler",
+     "image_url": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/d8d2a5af8ad943249a3ed7bb3b9e0393.jpg",
+     "is_new": false,
+     "discount_price": null,
+     "discount_label": null
+    }
+   ],
+   "campaigns": [
+    {
+     "id": 4,
+     "title": "🍰 Doğum gününde pasta dilimi hediye",
+     "description": "Kimliğini göstermen yeterli.",
+     "image_url": "https://demo-tatlici.34-179-230-228.sslip.io/static/uploads/b46745928a8e495b8a81740bf45491ac.jpg",
+     "badge": "HEDİYE",
+     "active": true,
+     "created_at": "2026-12-04T22:21:13.535789+03:00",
+     "reward_stamps": 0,
+     "action_url": null,
+     "action_label": null
+    }
+   ],
+   "menuNote": "Menüdeki fiyatlar yalnızca bilgilendirme amaçlıdır. Uygulama üzerinden online ödeme veya sipariş alınmaz; ödeme işletmede yapılır."
   }
  ]
 }
