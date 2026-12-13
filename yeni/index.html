@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mührüm · Her ziyaret bir mühür</title>
+<meta name="description" content="Kafe, berber, kuaför, güzellik merkezi ve esnaf için dijital damga (sadakat) kartı. Tüm kartların tek uygulamada.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16122B">
+<link rel="stylesheet" href="yeni.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Mührüm ana sayfa">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="3 3.2"/><circle cx="20" cy="20" r="10" fill="currentColor"/><path d="M15.5 20.5l3 3 6-7" fill="none" stroke="#FBF8F4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Mührüm</span>
+  </a>
+  <nav aria-label="Bölümler">
+    <a href="#nasil">Nasıl çalışır</a>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#isletmeler">İşletmeler</a>
+    <a href="/gizlilik/">Gizlilik</a>
+  </nav>
+  <a class="pill pill-ghost" href="/">Eski arayüz</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob b1" aria-hidden="true"></div>
+    <div class="blob b2" aria-hidden="true"></div>
+    <div class="blob b3" aria-hidden="true"></div>
+
+    <div class="hero-copy">
+      <p class="eyebrow reveal">Dijital damga kartı · Kafe · Berber · Kuaför · Esnaf</p>
+      <h1 class="headline" aria-label="Her ziyaret bir mühür.">
+        <span class="line"><span>Her</span></span>
+        <span class="line"><span>ziyaret</span></span>
+        <span class="line"><span>bir <em>mühür.</em></span></span>
+      </h1>
+      <p class="lead reveal">Cüzdanda kaybolan karton kartlara veda. Sevdiğin işletmelerin tüm damga kartları tek uygulamada, QR'ı okut ya da NFC etiketine dokun, mührün düşsün.</p>
+      <div class="cta reveal">
+        <a class="pill pill-solid magnetic" href="#nasil">Nasıl çalışır <span aria-hidden="true">↓</span></a>
+        <a class="pill pill-line magnetic" href="#isletmeler">İşletmeleri keşfet</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal" aria-label="Etkileşimli örnek damga kartı">
+      <div class="stampcard" id="stampcard">
+        <div class="sc-top">
+          <div>
+            <p class="sc-kicker">Örnek kart</p>
+            <p class="sc-name">Köşedeki Kahveci</p>
+          </div>
+          <span class="sc-badge" id="sc-count">0 / 6</span>
+        </div>
+        <div class="sc-grid" id="sc-grid" role="list"></div>
+        <div class="sc-foot">
+          <p class="sc-reward" id="sc-reward">Ödül: <b>1 Kahve İkram</b></p>
+          <button class="sc-btn" id="sc-btn" type="button">Mühürle</button>
+        </div>
+        <div class="sc-done" id="sc-done" aria-live="polite"></div>
+      </div>
+      <p class="hint">Dene: kartı doldur, ödülü gör.</p>
+    </div>
+
+    <a class="scroll-cue" href="#nasil" aria-label="Aşağı kaydır"><span></span></a>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" aria-label="Mührüm'ü kullanan işletme türleri">
+    <div class="marquee-track">
+      <span>Kafe</span><i>✦</i><span>Berber</span><i>✦</i><span>Kuaför</span><i>✦</i><span>Fırın</span><i>✦</i><span>Güzellik merkezi</span><i>✦</i><span>Çiçekçi</span><i>✦</i><span>Terzi</span><i>✦</i><span>Oto yıkama</span><i>✦</i><span>Dondurmacı</span><i>✦</i><span>Pet kuaför</span><i>✦</i>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="how" id="nasil">
+    <div class="how-sticky">
+      <p class="eyebrow">Nasıl çalışır</p>
+      <h2 class="h2">Üç adım.<br><span class="outline">Sıfır karton.</span></h2>
+      <p class="muted">Uygulama işletmeye ilk okutmada bağlanır. Sonrası sadece bir dokunuş.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="num">01</span>
+        <div>
+          <h3>Okut ya da dokun</h3>
+          <p>Kasadaki QR'ı kamerayla okut veya NFC etiketine telefonunu yaklaştır. İlk seferde telefon numaran ve 4 haneli PIN'inle (ya da Google ile) kaydolursun.</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <span class="num">02</span>
+        <div>
+          <h3>Mührünü topla</h3>
+          <p>Her ziyarette kartına bir mühür düşer. Kaç mühür kaldığını, hangi ödülün yaklaştığını anında görürsün.</p>
+        </div>
+      </li>
+      <li class="step reveal">
+        <span class="num">03</span>
+        <div>
+          <h3>Ödülünü al</h3>
+          <p>Kart dolunca ödül hazır. Kasadaki ödül QR'ını okut, "teslim al"a dokun, ikramın seni bekliyor.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- FEATURES / BENTO -->
+  <section class="features" id="ozellikler">
+    <div class="sec-head">
+      <p class="eyebrow">Özellikler</p>
+      <h2 class="h2">Küçük işletmeye<br>büyük sadakat.</h2>
+    </div>
+    <div class="bento">
+      <article class="tile t-big tilt reveal">
+        <span class="tag">Gizlilik</span>
+        <h3>Merkezi sunucu yok.</h3>
+        <p>Kart, damga ve hesap bilgilerin bağlandığın işletmenin kendi sunucusunda durur. Reklam için kimseyle paylaşılmaz, satılmaz.</p>
+        <div class="orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      </article>
+      <article class="tile t-violet tilt reveal">
+        <span class="tag">Giriş</span>
+        <h3>SMS yok, 4 haneli PIN.</h3>
+        <p>Hızlı ve güvenli. İstersen Google ile gir.</p>
+        <div class="pin" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </article>
+      <article class="tile t-cream tilt reveal">
+        <span class="tag">Keşif</span>
+        <h3>Keşfet &amp; Yakınımdaki</h3>
+        <p>Yeni işletmeleri, menülerini ve kampanyalarını uygulamadan gör.</p>
+      </article>
+      <article class="tile t-dark tilt reveal">
+        <span class="tag">Tek yer</span>
+        <h3>Tüm kartların tek cepte.</h3>
+        <p>Kahvecinden berberine, her işletmenin kartı aynı uygulamada.</p>
+      </article>
+      <article class="tile t-line tilt reveal">
+        <span class="tag">KVKK</span>
+        <h3>İstediğin an sil.</h3>
+        <p>Profil → Verilerimi ve Hesabımı Sil. Hemen gerçekleşir. <a href="/hesap-silme/">Ayrıntı</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section class="directory" id="isletmeler">
+    <div class="sec-head row">
+      <div>
+        <p class="eyebrow">İşletmeler</p>
+        <h2 class="h2">Şehrin mühürleri.</h2>
+      </div>
+      <div class="chips" role="group" aria-label="Kategoriye göre süz">
+        <button class="chip is-on" type="button" data-filter="all">Hepsi</button>
+        <button class="chip" type="button" data-filter="Yeme-içme">Yeme-içme</button>
+        <button class="chip" type="button" data-filter="Bakım &amp; esnaf">Bakım &amp; esnaf</button>
+      </div>
+    </div>
+    <p class="muted small" id="dir-note">Liste yükleniyor…</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <!-- CTA -->
+  <section class="outro">
+    <p class="eyebrow reveal">Bir sonraki kahve</p>
+    <h2 class="giant reveal" aria-label="Mührüm">Müh<span>r</span>üm</h2>
+    <p class="lead center reveal">Mühür seni bekliyor.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="yr">2026</span> Mührüm</p>
+  <nav aria-label="Alt bağlantılar">
+    <a href="/gizlilik/">Gizlilik Politikası</a>
+    <a href="/hesap-silme/">Hesap ve Veri Silme</a>
+    <a href="/">Eski arayüz</a>
+  </nav>
+</footer>
+
+<script src="yeni.js" defer></script>
+</body>
+</html>
