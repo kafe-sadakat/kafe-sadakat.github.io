@@ -15,6 +15,8 @@ Kurallar:
   metni / adresi sokamaz). Logo yalnızca işletmenin kendi alan adındaysa alınır.
 - Bir sunucuya ulaşılamazsa önceki dizindeki kaydı korunur (`staleSince` ile); 14 günden uzun süredir ulaşılamayan
   kayıt düşer. Böylece kısa kesintide işletme dizinden kaybolmaz.
+- Çalışma saatleri `hours` olarak taşınır; `isOpen` hep None kalır. Dizin günde bir üretildiği için açık / kapalı
+  durumu uygulamada, telefonda hesaplanır.
 - Yalnızca Python standart kitaplığı; dış bağımlılık yok.
 """
 from __future__ import annotations
@@ -39,6 +41,27 @@ STALE_DROP_DAYS = 14
 USER_AGENT = "MuhrumDirectoryBot/1.0 (+https://kafe-sadakat.github.io/)"
 
 SECTOR_LABELS = {"food_coffee": "Yeme-içme", "local_shop": "Bakım & esnaf", "": "İşletme"}
+# cafe-loyalty-template/app/services/venue_profile.py ile aynı liste: anahtar → (sektör, ad).
+CATEGORIES = {
+    "coffee": ("food_coffee", "Kahve"),
+    "tea": ("food_coffee", "Çay evi"),
+    "dessert": ("food_coffee", "Tatlı"),
+    "bakery": ("food_coffee", "Fırın"),
+    "ice_cream": ("food_coffee", "Dondurma"),
+    "breakfast": ("food_coffee", "Kahvaltı"),
+    "fast_food": ("food_coffee", "Burger & pizza"),
+    "restaurant": ("food_coffee", "Restoran"),
+    "barber": ("local_shop", "Berber"),
+    "hairdresser": ("local_shop", "Kuaför"),
+    "beauty": ("local_shop", "Güzellik"),
+    "pet_care": ("local_shop", "Evcil hayvan"),
+    "car_wash": ("local_shop", "Oto yıkama"),
+    "dry_cleaning": ("local_shop", "Kuru temizleme"),
+    "tailor": ("local_shop", "Terzi"),
+    "florist": ("local_shop", "Çiçekçi"),
+}
+AMENITIES = ("wifi", "work", "garden", "parking", "vegan", "meeting")
+TIME_RE = re.compile(r"(?:[01][0-9]|2[0-3]):[0-5][0-9]")
 LAT_RANGE = (35.8, 42.2)
 LNG_RANGE = (25.6, 44.9)
 HEX_RE = re.compile(r"^#(?:[0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$")
@@ -48,6 +71,28 @@ DEFAULT_ACCENT = "#5B2EFF"
 
 def clean_text(value, limit: int) -> str:
     return " ".join(CTRL_RE.sub(" ", str(value or "")).split())[:limit]
+
+
+def to_hours(raw) -> list | None:
+    """Pazartesiden başlayan 7 gün: {"open", "close"} ya da None (kapalı). Biçim bozuksa hiç taşınmaz."""
+    if not isinstance(raw, list) or len(raw) != 7:
+        return None
+    days = []
+    for day in raw:
+        if day is None:
+            days.append(None)
+            continue
+        times = [day.get("open"), day.get("close")] if isinstance(day, dict) else []
+        if len(times) != 2 or not all(isinstance(t, str) and TIME_RE.fullmatch(t) for t in times):
+            return None
+        days.append({"open": times[0], "close": times[1]})
+    return days if any(days) else None
+
+
+def to_category(raw, sector: str) -> str:
+    """Tanınmayan ya da sektörle çelişen kategori alınmaz (sektör adı gösterilir)."""
+    key = raw if isinstance(raw, str) and raw in CATEGORIES else ""
+    return key if key and sector in ("", CATEGORIES[key][0]) else ""
 
 
 def normalize_https(url: str) -> str | None:
@@ -107,6 +152,8 @@ def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
     """public-info → mobil DirectoryCafe. Tüm alanlar doğrulanır."""
     name = clean_text(info.get("business_name"), 60) or "İşletme"
     sector = info.get("sector") if info.get("sector") in ("food_coffee", "local_shop") else ""
+    category = to_category(info.get("category"), sector)
+    amenities = info.get("amenities") if isinstance(info.get("amenities"), dict) else {}
     loc = info.get("location") if isinstance(info.get("location"), dict) else {}
     city = clean_text(loc.get("city"), 40)
     district = clean_text(loc.get("district"), 40)
@@ -128,7 +175,8 @@ def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
         "id": cafe_id(server_url),
         "name": name,
         "sector": sector or "any",
-        "categoryLabel": SECTOR_LABELS[sector],
+        "category": category,
+        "categoryLabel": CATEGORIES[category][1] if category else SECTOR_LABELS[sector],
         "district": district,
         "city": city,
         "address": address,
@@ -141,12 +189,13 @@ def to_directory_cafe(server_url: str, info: dict, entry: dict) -> dict:
         "isFeatured": bool(entry.get("featured")),
         "isNew": False,
         "openHours": "",
+        "hours": to_hours(info.get("hours")),
         "accentColor": accent,
         "logoUrl": logo,
         "stampTarget": stamp_target,
         "rewardName": clean_text(info.get("reward_name"), 80) or "Ödül",
         "supportsNfc": supports_nfc,
-        "amenities": {"wifi": False, "work": False, "garden": False, "parking": False, "vegan": False, "meeting": False},
+        "amenities": {key: amenities.get(key) is True for key in AMENITIES},
         "tags": ["QR", "NFC"] if supports_nfc else ["QR"],
         "serverUrl": server_url,
         "products": [],
